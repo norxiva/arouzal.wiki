@@ -27,3 +27,7 @@ https://www.scientificlinux.org/
 ### 什么时候使用CountDownLatch
 
 http://www.importnew.com/15731.html
+
+### Spring Boot 2.0 - WebFlux framework
+
+http://www.jianshu.com/p/f4ff6d74ad4a
