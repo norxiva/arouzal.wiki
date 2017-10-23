@@ -39,3 +39,7 @@ http://blog.csdn.net/quincuntial/article/details/53401917
 ### Spring Boot 2.0 Features
 
 http://www.devglan.com/spring-boot/spring-boot-2-0-features
+
+### 使用spring-boot-devtools进行热部署
+
+http://www.cnblogs.com/aqsunkai/p/6690574.html
