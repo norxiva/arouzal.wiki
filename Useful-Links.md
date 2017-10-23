@@ -35,3 +35,7 @@ http://www.jianshu.com/p/f4ff6d74ad4a
 ### Spring Boot 2.0.0参考手册_中文版_Part IV_24
 
 http://blog.csdn.net/quincuntial/article/details/53401917
+
+### Spring Boot 2.0 Features
+
+http://www.devglan.com/spring-boot/spring-boot-2-0-features
