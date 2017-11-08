@@ -61,3 +61,7 @@ https://github.com/RayRoestenburg/akka-in-action
 http://erlang.org/documentation/doc-4.8.2/doc/design_principles/fsm.html
 
 https://google.github.io/styleguide/javaguide.html
+
+### Akka persistence设计理念之CQRS
+
+https://segmentfault.com/a/1190000010474357
