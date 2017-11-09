@@ -72,6 +72,8 @@ https://sachabarbs.wordpress.com/2016/08/16/akka-persistent-actors/
 
 http://www.cnblogs.com/netfocus/category/496012.html
 
+https://www.slideshare.net/SanderMak/eventsourced-architectures-with-akka
+
 ### leveldb demo
 
 http://blog.csdn.net/chary8088/article/details/54945303
