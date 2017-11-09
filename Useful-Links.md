@@ -71,3 +71,7 @@ https://github.com/godpan/akka-demo
 ### leveldb demo
 
 http://itindex.net/detail/53033-leveldb-%E5%AD%A6%E4%B9%A0-%E5%AE%9E%E8%B7%B5
+
+### sbt 
+
+http://www.scala-sbt.org/download.html
