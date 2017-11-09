@@ -70,6 +70,8 @@ https://github.com/godpan/akka-demo
 
 https://sachabarbs.wordpress.com/2016/08/16/akka-persistent-actors/
 
+http://www.cnblogs.com/netfocus/category/496012.html
+
 ### leveldb demo
 
 http://itindex.net/detail/53033-leveldb-%E5%AD%A6%E4%B9%A0-%E5%AE%9E%E8%B7%B5
