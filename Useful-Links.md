@@ -74,6 +74,8 @@ http://www.cnblogs.com/netfocus/category/496012.html
 
 ### leveldb demo
 
+http://blog.csdn.net/chary8088/article/details/54945303
+
 http://itindex.net/detail/53033-leveldb-%E5%AD%A6%E4%B9%A0-%E5%AE%9E%E8%B7%B5
 
 ### sbt 
