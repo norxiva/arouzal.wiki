@@ -74,6 +74,8 @@ http://www.cnblogs.com/netfocus/category/496012.html
 
 https://www.slideshare.net/SanderMak/eventsourced-architectures-with-akka
 
+https://blog.codecentric.de/en/2016/08/cqrs-es-akka/
+
 ### leveldb demo
 
 http://blog.csdn.net/chary8088/article/details/54945303
