@@ -76,6 +76,8 @@ https://www.slideshare.net/SanderMak/eventsourced-architectures-with-akka
 
 https://blog.codecentric.de/en/2016/08/cqrs-es-akka/
 
+https://www.slideshare.net/javiersantospaniego/codemotion-akka-persistence-cqrs2-fes-y-otras-siglas-del-montn?qid=d2fc6dde-f447-4fc2-ae71-27d28b9d259f&v=&b=&from_search=3
+
 ### leveldb demo
 
 http://blog.csdn.net/chary8088/article/details/54945303
